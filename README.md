@@ -1,2 +1,2 @@
 # RevisaoGitHub
-revisao de fixo basico do git
+revisao de comandos do fluxo básico GIT
